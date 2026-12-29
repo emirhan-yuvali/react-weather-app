@@ -1,8 +1,32 @@
-# React + Vite
+# React Hava Durumu Arayüzü
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React ve Vite kullanılarak hazırlanmış bir hava durumu arayüzü başlangıç projesidir. Arayüz React bileşenleriyle oluşturulur ve stiller CSS üzerinden yönetilir.
 
-Currently, two official plugins are available:
+## Teknolojiler
+- React 18
+- Vite 4
+- Material UI
+- Axios
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Kurulum
+```bash
+npm install
+npm run dev
+```
+Geliştirme sunucusunun verdiği yerel adresi tarayıcıda açın.
+
+## Kullanılabilir komutlar
+```bash
+npm run dev      # Geliştirme sunucusu
+npm run build    # Üretim derlemesi
+npm run preview  # Derlemeyi yerel olarak önizleme
+npm run lint     # ESLint kontrolü
+```
+
+## Proje yapısı
+- `src/App.jsx`: Ana React bileşeni
+- `src/main.jsx`: Uygulama giriş noktası
+- `src/style.css`: Genel stiller
+- `public/`: Statik dosyalar
+
+> Not: Bu depo bir başlangıç/deneme projesidir. Hava durumu verisi sağlayan servis ve API yapılandırması projedeki mevcut kod üzerinden ayrıca tamamlanmalıdır.
